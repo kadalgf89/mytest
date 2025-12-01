@@ -1,0 +1,2 @@
+# mytest
+just try test
